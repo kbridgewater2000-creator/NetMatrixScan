@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="case_charcoal">#1D2023</color>
+    <style name="App" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/case_charcoal</item>
+        <item name="android:statusBarColor">@color/case_charcoal</item>
+        <item name="android:navigationBarColor">@color/case_charcoal</item>
+        <item name="android:colorAccent">#FFC814</item>
+    </style>
+</resources>
